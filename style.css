@@ -1,0 +1,28 @@
+body {
+    background-color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+h1 {
+    color:aquamarine;
+    text-align: center;
+}
+a {
+    background-color: brown;
+    color: azure;
+    padding: 10px 15px;
+    text-decoration: line-through;
+    border-radius: 8px;
+    text-align: center;
+}
+figcaption {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.center {
+    text-align: center;
+}
